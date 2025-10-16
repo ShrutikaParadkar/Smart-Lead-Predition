@@ -1,0 +1,11 @@
+name,company_size,industry,region,traffic_source,site_visits,avg_session_duration,emails_opened,demo_requested,time_since_first_interaction,converted
+Theresa Lewis,201-500,Healthcare,Australia,Organic,4,4.14,4,0,9/19/2024,0
+Lisa Ruiz,201-500,Retail,Asia,Webinar,10,6.28,7,0,10/28/2024,1
+Suzanne Hester,Nov-50,Education,Africa,Ad,5,6.9,6,1,5/20/2025,1
+John Smith,51-200,Healthcare,North America,Webinar,5,3.51,4,0,6/15/2025,0
+Vincent Brown,1-Oct,Education,Australia,Ad,4,6.16,9,0,6/12/2025,1
+Glen Hayes,1-Oct,Tech,Africa,Organic,2,5.22,2,0,6/21/2025,0
+Karen Wilson,201-500,Education,Africa,Organic,7,4.85,2,1,9/13/2024,1
+Rhonda Garrett,1-Oct,Education,Asia,Webinar,8,5.22,4,0,11/8/2024,1
+Philip Quinn,1-Oct,Finance,Europe,Organic,3,4.77,4,0,7/28/2024,0
+Lynn Morgan,201-500,Healthcare,Asia,Webinar,4,4.91,0,1,9/8/2024,0
